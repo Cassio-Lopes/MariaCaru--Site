@@ -6,7 +6,7 @@
  * definitiva de horário e estoque também acontece no gatilho do Supabase.
  */
 const WHATSAPP_NUMBER = '5511916778894';
-const DELIVERY_FEE = 6.00;
+const DELIVERY_FEE = 7.00;
 const SUPABASE_URL = 'https://tvtusqlmioyhfwlmqtlu.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_lxISwyVV1PDGm2q4vAP3KA_J_bqoi6I';
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
